@@ -1,0 +1,9 @@
+data/
+saved/
+*.pt
+*.pth
+*.pkl
+*.csv
+.ipynb_checkpoints/
+__pycache__/
+.env
